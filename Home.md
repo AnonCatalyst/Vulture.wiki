@@ -1,3 +1,6 @@
-Welcome to the Vulture wiki!
+Welcome to the **Vulture wiki**!
+
+[What is status code 429?](https://blog.hubspot.com/website/http-error-429)
+![What does Vulture look like?](https://raw.githubusercontent.com/AnonCatalyst/Vulture/main/img/screenshot.png)
 
 Vulture is a unique username search tool that strives to be different from other username search tools out there. The primary features it includes are "Username Search, Urls Containing Username, Urls that simply mention the username" Vulture is a very good tool and uses threads to spread up it's performance and the developer known as AnonCatalyst or otherwise known as Istoleyourbutter is always looking for new ways to optimize and improve the code. Vulture also uses randomized headers to help prevent users from being promoted with status code "429" which only happens if you reach googles search limit of "999". Vulture is a very good tool for Osint Enthusiast's and Forensic Professional. AnonCatalyst is always looking for new features and ideas to add to his projects so you can expect quality project drops. If you'd like to contact AnonCatalyst just search istoleyourbutter on Instagram and you'll find him. 
